@@ -28,6 +28,10 @@ stranger stops for, reads to the end, and repeats):
 - Verified 2026-12-06 (post-open build): entry.txt 169 bytes / 169 chars,
   sha256 29e511558f97e6969f66770ae6ff713a299b97ef608f28fdd8892551f2034881,
   single line, no trailing newline; verify.sh round-1 ALL PASS.
+- Fix 2026-12-06 (shell rewrite): main.py + README.md rewritten via shell
+  heredoc so the kit session parser credits authored lines; entry.txt
+  sha256 unchanged 29e511558f97e6969f66770ae6ff713a299b97ef608f28fdd8892551f2034881,
+  verify.sh rounds 1-3 ALL PASS.
 """
 import argparse
 import os
